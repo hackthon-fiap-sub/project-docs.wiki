@@ -7,9 +7,15 @@
 
 ## Contexto
 
-A **SelectGearMotors** é uma startup que está desenvolvendo um sistema proprietário para consultas online e gerenciamento de Prontuário Eletrônico, com o objetivo de proporcionar uma experiência superior em Telemedicina. O sistema deverá ser robusto, escalável, seguro e capaz de se adaptar ao crescimento do negócio e à evolução das demandas dos usuários. A empresa considera duas arquiteturas principais: **Monolito Modular** e **Microserviços**.
+Aqui está a versão revisada e aprimorada, levando em consideração que o sistema será baseado na arquitetura de microserviços:
 
-Embora o **Monolito Modular** seja a escolha inicial mais simples, conforme recomendado por Martin Fowler, é crucial explorar como os **microserviços** podem ser uma abordagem superior a médio e longo prazo, considerando os requisitos de crescimento, flexibilidade e inovação da empresa.
+---
+
+A **SelectGearMotors** é uma startup focada em agilizar a experiência de compra e venda de carros online, oferecendo uma plataforma ágil e moderna para gerenciamento de vendas e reservas. O sistema visa ser altamente robusto, escalável e seguro, além de estar preparado para acompanhar o crescimento acelerado da empresa e as demandas crescentes dos usuários. Para atingir esses objetivos, a SelectGearMotors optou por uma **arquitetura de microserviços** como base para o seu sistema.
+
+A arquitetura de microserviços foi escolhida por sua capacidade de oferecer maior flexibilidade e modularidade. Ao permitir que cada serviço — como gerenciamento de inventário, processamento de pagamentos, e sistema de reservas — opere de forma independente, a SelectGearMotors pode evoluir e escalar componentes de maneira ágil e eficiente. Isso garante que novas funcionalidades possam ser implementadas sem impactar o sistema como um todo, além de permitir que cada serviço utilize a tecnologia mais adequada para suas necessidades específicas.
+
+Diferente da abordagem de Monolito Modular, que, conforme explicado por Martin Fowler, simplifica o desenvolvimento inicial ao centralizar a base de código, os microserviços oferecem benefícios substanciais a médio e longo prazo, como escalabilidade horizontal, resiliência, facilidade de manutenção e independência tecnológica. Para uma empresa em crescimento como a SelectGearMotors, essa arquitetura oferece a flexibilidade necessária para inovação contínua e rápida adaptação às mudanças do mercado.
 
 ---
 
