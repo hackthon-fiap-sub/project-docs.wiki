@@ -8,7 +8,7 @@ Este documento contém os registros das principais decisões arquiteturais tomad
 **Data**: 14 de julho de 2024  
 Veja os detalhes completos sobre a [Decisão de Arquitetura MVP](Decisão-de-Arquitetura-MVP-SelectGearMotors).
 
-## Decisão de Arquitetura SAGA Health&SelectGearMotors
+## Decisão de Arquitetura SAGA SelectGearMotors
 **Data**: 14 de Setembro de 2024  
 Para mais informações sobre a escolha do padrão SAGA, veja a [Decisão de Arquitetura SAGA](Decisão-de-Arquitetura-SAGA-SelectGearMotors).
 
